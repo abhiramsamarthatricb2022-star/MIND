@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- AgriMate Aesthetic Palette -->
+    <color name="primary">#2E7D32</color> <!-- Forest Green -->
+    <color name="primary_light">#60ad5e</color>
+    <color name="primary_dark">#005005</color>
+    <color name="primary_variant">#005005</color>
+
+    <color name="secondary">#66BB6A</color> <!-- Leaf Green -->
+    <color name="accent">#F9A825</color> <!-- Wheat Yellow -->
+
+    <color name="background">#FAFAF5</color> <!-- Off White -->
+    <color name="card_background">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <color name="soft_green_gradient_start">#E8F5E9</color>
+    <color name="soft_green_gradient_end">#C8E6C9</color>
+
+    <!-- Stepper Colors -->
+    <color name="indian_saffron">#FF9933</color>
+    <color name="indian_green">#138808</color>
+
+    <!-- Legacy / Compatibility -->
+    <color name="terracotta">#2E7D32</color> <!-- Map old color to new theme to avoid crashes -->
+</resources>

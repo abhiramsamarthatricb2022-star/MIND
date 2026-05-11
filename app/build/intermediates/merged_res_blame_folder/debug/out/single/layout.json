@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_production_details.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_production_details.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\item_profile.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\item_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_animal_selection.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_animal_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_livestock.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_livestock.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_recipe_result.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_recipe_result.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\item_animal.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\item_animal.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\activity_login.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "com.farmfeed.pro.app-mergeDebugResources-41:/layout/activity_login.xml",
+        "source": "com.farmfeed.pro.app-main-44:/layout/activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\activity_stepper.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\activity_stepper.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_home.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_home.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\item_market_price.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\item_market_price.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_ingredient_selection.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_ingredient_selection.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\item_ingredient.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\item_ingredient.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_profile.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-mergeDebugResources-41:\\layout\\fragment_market.xml",
+        "source": "C:\\Users\\samar\\.gradle\\daemon\\8.0\\com.farmfeed.pro.app-main-44:\\layout\\fragment_market.xml"
+    }
+]
